@@ -1,4 +1,4 @@
-package api.LanceNestAPI.src.client.models.blockstaterenderer;
+package api.LanceNestAPI.src.client.geometry.blockstategeometry;
 
 import java.util.function.Function;
 

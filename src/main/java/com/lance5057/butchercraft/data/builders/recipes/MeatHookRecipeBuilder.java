@@ -7,7 +7,7 @@ import java.util.Map;
 import com.lance5057.butchercraft.Butchercraft;
 import com.lance5057.butchercraft.workstations.hook.recipes.HookRecipe;
 
-import api.LanceNestAPI.src.client.BlacklistedModel;
+import api.LanceNestAPI.src.client.models.BlacklistedModel;
 import api.LanceNestAPI.src.recipes.AnimatedRecipeItemUse;
 import api.LanceNestAPI.src.recipes.RecipeMobEffect;
 import net.minecraft.advancements.Advancement;

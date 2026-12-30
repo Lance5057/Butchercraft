@@ -8,7 +8,7 @@ import org.joml.Vector4f;
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 
-import api.LanceNestAPI.src.client.BlacklistedModel;
+import api.LanceNestAPI.src.client.models.BlacklistedModel;
 import api.LanceNestAPI.src.util.rendering.animation.floats.AnimationFloatTransform;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.renderer.MultiBufferSource;

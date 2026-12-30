@@ -1,4 +1,4 @@
-package api.LanceNestAPI.src.client.models.blockstaterenderer;
+package api.LanceNestAPI.src.client.geometry.blockstategeometry;
 
 import javax.annotation.Nullable;
 import javax.annotation.ParametersAreNonnullByDefault;

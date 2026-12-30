@@ -1,4 +1,4 @@
-package api.LanceNestAPI.src.client.models.blockstaterenderer;
+package api.LanceNestAPI.src.client.geometry.blockstategeometry;
 
 import com.google.gson.JsonDeserializationContext;
 import com.google.gson.JsonObject;

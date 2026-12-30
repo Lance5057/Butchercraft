@@ -10,7 +10,7 @@ import com.lance5057.butchercraft.data.builders.recipes.loottables.ButcherBlockL
 import com.lance5057.butchercraft.data.builders.recipes.loottables.MeatHookLoottables;
 import com.lance5057.butchercraft.tags.ButchercraftItemTags;
 
-import api.LanceNestAPI.src.client.BlacklistedModel;
+import api.LanceNestAPI.src.client.models.BlacklistedModel;
 import api.LanceNestAPI.src.recipes.RecipeMobEffect;
 import api.LanceNestAPI.src.util.rendering.animation.floats.AnimatedFloat;
 import api.LanceNestAPI.src.util.rendering.animation.floats.AnimatedFloatVector3;
