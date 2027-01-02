@@ -6,9 +6,11 @@ import org.apache.logging.log4j.Logger;
 import com.lance5057.butchercraft.armor.BCArmorMaterial;
 import com.lance5057.butchercraft.entity.ButchercraftVillagers;
 
+import api.LanceNestAPI.src.LanceNestAPI;
 import net.minecraft.resources.ResourceLocation;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.config.ModConfig;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
@@ -42,6 +44,9 @@ public class Butchercraft {
 		ButchercraftMobEffects.register(modEventBus);
 		ButchercraftFluids.register(modEventBus);
 		ButchercraftVillagers.register(modEventBus);
+
+		if (!ModList.get().isLoaded("compendium") && !ModList.get().isLoaded("extradelight"))
+			LanceNestAPI.init(modEventBus);
 	}
 
 	public void setupClient(FMLClientSetupEvent event) {

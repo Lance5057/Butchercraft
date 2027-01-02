@@ -5,6 +5,7 @@ import java.util.function.Supplier;
 import api.LanceNestAPI.src.AdvancedDisplay.AdvancedDisplayBlock;
 import api.LanceNestAPI.src.AdvancedDisplay.AdvancedDisplayBlockEntity;
 import api.LanceNestAPI.src.AdvancedDisplay.AdvancedDisplayMenu;
+import api.LanceNestAPI.src.client.models.registries.APIModelRegistry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.inventory.MenuType;
@@ -13,6 +14,7 @@ import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.common.extensions.IMenuTypeExtension;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredHolder;
@@ -42,7 +44,7 @@ public class LanceNestAPI {
 	public static final Supplier<MenuType<AdvancedDisplayMenu>> ADVANCED_DISPLAY_MENU = MENU_TYPES
 			.register("advanced_display_menu", () -> IMenuTypeExtension.create(AdvancedDisplayMenu::new));
 
-	public LanceNestAPI() {
-
+	public static void init(IEventBus modEventBus) {
+		APIModelRegistry.register(modEventBus);
 	}
 }
