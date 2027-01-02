@@ -515,17 +515,17 @@ public class Advancements implements AdvancementProvider.AdvancementGenerator {
 //						Component.translatable(Butchercraft.MOD_ID + ".advancement.whole_goat.desc"), Optional.empty(),
 //						AdvancementType.CHALLENGE, true, true, false))
 //				.addCriterion("whole_goat_ribs",
-//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_MUTTON_RIBS.get()))
+//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_GOAT_RIBS.get()))
 //				.addCriterion("whole_goat_roast",
-//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_MUTTON_ROAST.get()))
+//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_GOAT_ROAST.get()))
 //				.addCriterion("whole_goat_scraps",
-//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_MUTTON_SCRAPS.get()))
+//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_GOAT_SCRAPS.get()))
 //				.addCriterion("whole_goat_stew",
-//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_MUTTON_STEW_MEAT.get()))
+//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_GOAT_STEW_MEAT.get()))
 //				.addCriterion("whole_goat_cubed",
-//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_CUBED_MUTTON.get()))
+//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_CUBED_GOAT.get()))
 //				.addCriterion("whole_goat_ground",
-//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_GROUND_MUTTON.get()))
+//						ConsumeItemTrigger.TriggerInstance.usedItem(ButchercraftItems.COOKED_GROUND_GOAT.get()))
 //				.save(consumer, ResourceLocation.fromNamespaceAndPath(Butchercraft.MOD_ID, "whole_goat"),
 //						existingFileHelper);
 //

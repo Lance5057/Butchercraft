@@ -500,6 +500,24 @@ public class ItemTagGenerator extends ItemTagsProvider {
 		tag(ItemTags.WOLF_FOOD).addTag(ButchercraftItemTags.MEAT);
 		tag(ItemTags.PIGLIN_FOOD).addTag(ButchercraftItemTags.MEAT_COOKED);
 
+		tag(ButchercraftItemTags.BUNNY_EARS).add(ButchercraftItems.BLACK_BUNNY_EARS.get(),
+				ButchercraftItems.BROWN_BUNNY_EARS.get(), ButchercraftItems.GOLD_BUNNY_EARS.get(),
+				ButchercraftItems.SALT_BUNNY_EARS.get(), ButchercraftItems.WHITE_BUNNY_EARS.get(),
+				ButchercraftItems.SPLOTCHED_BUNNY_EARS.get());
+		tag(ButchercraftItemTags.BUNNY_TAILS).add(ButchercraftItems.BLACK_BUNNY_TAIL.get(),
+				ButchercraftItems.BROWN_BUNNY_TAIL.get(), ButchercraftItems.GOLD_BUNNY_TAIL.get(),
+				ButchercraftItems.SALT_BUNNY_TAIL.get(), ButchercraftItems.WHITE_BUNNY_TAIL.get(),
+				ButchercraftItems.SPLOTCHED_BUNNY_TAIL.get());
+		tag(ButchercraftItemTags.TAXIDERMY).add(ButchercraftItems.TAXIDERMY_COW_ITEM_BLOCK.get(),
+				ButchercraftItems.TAXIDERMY_PIG_ITEM_BLOCK.get(), ButchercraftItems.TAXIDERMY_SHEEP_ITEM_BLOCK.get(),
+				ButchercraftItems.TAXIDERMY_GOAT_ITEM_BLOCK.get(), ButchercraftItems.TAXIDERMY_CHICKEN_ITEM_BLOCK.get(),
+				ButchercraftItems.TAXIDERMY_BLACK_RABBIT_ITEM_BLOCK.get(),
+				ButchercraftItems.TAXIDERMY_BROWN_RABBIT_ITEM_BLOCK.get(),
+				ButchercraftItems.TAXIDERMY_GOLD_RABBIT_ITEM_BLOCK.get(),
+				ButchercraftItems.TAXIDERMY_SALT_RABBIT_ITEM_BLOCK.get(),
+				ButchercraftItems.TAXIDERMY_WHITE_RABBIT_ITEM_BLOCK.get(),
+				ButchercraftItems.TAXIDERMY_SPLOTCHED_RABBIT_ITEM_BLOCK.get());
+
 		tag(ButchercraftItemTags.LEATHER_SCRAP).add(ButchercraftItems.LEATHER_SCRAP.get());
 		tag(ButchercraftItemTags.KNIFE).add(ButchercraftItems.BUTCHER_KNIFE.get(),
 				ButchercraftItems.SKINNING_KNIFE.get(), ButchercraftItems.GUT_KNIFE.get(),
